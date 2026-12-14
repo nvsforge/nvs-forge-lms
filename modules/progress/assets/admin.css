@@ -1,0 +1,9 @@
+.nvsforgecp-admin-course{background:white;border:1px solid #ccd0d4;padding:18px;margin:14px 0;max-width:850px}
+        .nvsforgecp-admin-course select{width:430px;max-width:100%}
+        .nvsforgecp-admin-steps{border:1px solid #ddd;max-height:450px;overflow:auto;padding:8px}
+        .nvsforgecp-admin-step{display:flex;gap:8px;align-items:center;border-bottom:1px solid #eee;padding:5px}
+        .nvsforgecp-admin-step label{flex:1}
+
+.nvsforgecp-admin-course .forge-course-details > summary{cursor:pointer;font-weight:600;font-size:15px;padding:8px 0;overflow-wrap:anywhere}
+.nvsforgecp-admin-course .forge-course-details > summary:focus-visible{outline:2px solid #2271b1;outline-offset:3px}
+.nvsforgecp-admin-course .forge-course-body{padding-top:8px}

@@ -1,0 +1,6 @@
+.nvsforgeca-course{background:#fff;border:1px solid #ccd0d4;padding:18px;margin:14px 0;max-width:850px}.nvsforgeca-course select{max-width:100%;width:450px}.nvsforgeca-steps{border:1px solid #ddd;max-height:320px;overflow:auto;padding:10px}.nvsforgeca-step{display:block;padding:5px;border-bottom:1px solid #eee}.nvsforgeca-course .nvsforgeca-remove{color:#b32d2e}.nvsforgeca-order-controls{display:inline-flex;gap:4px;margin-left:12px}.nvsforgeca-order-controls button{min-width:28px}.nvsforgeca-step{display:flex;align-items:center;justify-content:space-between;gap:8px}.nvsforgeca-step label{flex:1}.nvsforgeca-course-head{display:flex;align-items:center;justify-content:space-between}
+
+.nvsforgeca-course .forge-course-details > summary{cursor:pointer;font-weight:600;font-size:15px;padding:8px 0;overflow-wrap:anywhere}
+.nvsforgeca-course .forge-course-details > summary:focus-visible{outline:2px solid #2271b1;outline-offset:3px}
+.nvsforgeca-course .forge-course-body{padding-top:8px}
+.nvsforgeca-course-head{justify-content:flex-end}.forge-course-order{margin-top:4px}

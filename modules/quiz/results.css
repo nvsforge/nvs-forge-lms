@@ -1,0 +1,24 @@
+.forge-results-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:.75rem;margin:1rem 0 1.5rem}.forge-results-stat{border:1px solid currentColor;border-radius:8px;padding:.75rem;min-width:0}.forge-results-stat span,.forge-results-stat strong{display:block}.forge-results-stat strong{font-size:1.5em;line-height:1.4}.forge-results-scroll{overflow-x:auto;margin-bottom:1.5rem}.forge-results .forge-results-table td:last-child{white-space:nowrap}
+
+.forge-results-admin .forge-results-summary{max-width:800px}.forge-results-admin .forge-results-stat{background:#fff;border-color:#c3c4c7}.forge-results-filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0}.forge-results-admin .widefat td{vertical-align:middle}.forge-results-admin .forge-results-table{background:#fff}.forge-results>.forge-results-summary:first-child{margin-top:0}
+
+.forge-results-stat{border-radius:10px;box-sizing:border-box}.forge-results>.forge-results-summary:first-child{margin-top:0}
+
+.forge-results-scroll{max-width:100%;min-width:0}
+.forge-results-stat,.forge-results-table td{overflow-wrap:anywhere}
+@media(max-width:480px){.forge-results-summary{grid-template-columns:repeat(auto-fit,minmax(min(110px,100%),1fr))}}
+
+/* Student results only: preserve desktop tables and certificate layouts. */
+.forge-results .forge-results-responsive .forge-results-mobile-label{display:none}
+@media (max-width:767px){
+ .forge-results .forge-results-scroll{overflow:visible}
+ .forge-results .forge-results-responsive{display:block;width:100%;max-width:100%;min-width:0;border:0;background:transparent;box-sizing:border-box}
+ .forge-results .forge-results-responsive thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
+ .forge-results .forge-results-responsive tbody{display:block;width:100%}
+ .forge-results .forge-results-responsive tbody tr{display:block;width:100%;box-sizing:border-box;border:1px solid currentColor;border-radius:8px;padding:.75rem 1rem;margin:0 0 1rem}
+ .forge-results .forge-results-responsive tbody td{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.75rem;align-items:start;width:100%;max-width:100%;min-width:0;box-sizing:border-box;padding:.5rem 0;border:0;background:transparent;text-align:start;white-space:normal;word-break:normal;overflow-wrap:anywhere}
+ .forge-results .forge-results-responsive tbody td:last-child{white-space:normal}
+ .forge-results .forge-results-responsive tbody td::before{content:none;display:none}
+ .forge-results .forge-results-responsive .forge-results-mobile-label{display:block;font-weight:600;min-width:0}
+ .forge-results .forge-results-responsive .forge-results-value{display:block;min-width:0;white-space:normal;word-break:normal;overflow-wrap:anywhere}
+}

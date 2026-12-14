@@ -1,0 +1,33 @@
+/* Assessment-style question panels; inherit the active theme. */
+.nvs-forge-practice{margin:2rem 0;color:inherit;line-height:1.6;min-width:0}
+.nvs-forge-practice .nvs-forge-practice-question{border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 24%,transparent);border-radius:10px;padding:1rem;margin:1rem 0;min-width:0;box-sizing:border-box;background:transparent}
+.nvs-forge-practice .nvs-forge-practice-prompt{font-weight:600;padding:0 .4rem;max-width:100%;white-space:normal;color:inherit;font-size:inherit}
+.nvs-forge-practice-options{display:flex;flex-direction:column;gap:.45rem}
+.nvs-forge-practice-choice{display:flex;align-items:baseline;gap:.5rem;cursor:pointer;margin:0;color:inherit;font:inherit}
+.nvs-forge-practice input.nvs-forge-practice-option{appearance:auto;flex:0 0 auto;margin:0;accent-color:currentColor;cursor:pointer}
+.nvs-forge-practice-option:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.nvs-forge-practice-option.ep-correct+span{font-weight:600}.nvs-forge-practice-option.ep-wrong+span{text-decoration:underline dashed}
+.nvs-forge-practice-feedback{margin:.75rem 0 .25rem}.nvs-forge-practice-feedback:empty{display:none}
+.nvs-forge-practice-reset{background:none;border:0;padding:4px 0;text-decoration:underline;color:inherit;cursor:pointer;font:inherit}
+.nvs-forge-practice-editor{border:1px solid currentColor;padding:20px}.nvs-forge-practice-editor-question{border-top:1px solid currentColor;padding:15px 0}.nvs-forge-practice-editor-actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+
+.nvs-forge-practice-editor-choice{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.nvs-forge-practice-editor-choice>.components-base-control{flex:1 1 180px;min-width:0}
+
+.nvs-forge-practice-editor-actions{margin-top:16px}
+.nvs-forge-practice [hidden]{display:none!important}
+.nvs-forge-practice-nav{margin-top:1rem}
+.nvs-forge-practice-nav button:disabled{opacity:.5;cursor:default}
+ .nvs-forge-practice-editor .forge-practice-toggle{font-weight:600;font-size:14px;margin-bottom:12px;color:inherit;padding:0;min-height:32px}
+.nvs-forge-practice-editor .nvs-forge-practice-editor-question{border:1px solid currentColor;border-radius:10px;padding:16px;margin:16px 0}
+.nvs-forge-practice-editor .nvs-forge-practice-editor-choice{display:grid;grid-template-columns:24px minmax(0,1fr) 36px;align-items:center;gap:8px;margin:8px 0}
+.nvs-forge-practice-editor .forge-practice-choice-label{display:flex;align-items:center;gap:8px;min-width:0;font-size:13px}
+.nvs-forge-practice-editor .forge-practice-choice-label span{flex:0 0 auto}
+.nvs-forge-practice-editor .forge-practice-choice-label input{flex:1;min-width:0;width:100%;height:36px;margin:0;box-sizing:border-box}
+.nvs-forge-practice-editor .nvs-forge-practice-editor-choice input[type=radio]{margin:0;align-self:center;justify-self:center}
+.nvs-forge-practice-editor .forge-practice-remove{width:36px;height:36px;padding:0;justify-content:center}
+.nvs-forge-practice-editor .nvs-forge-practice-editor-actions{justify-content:flex-start;align-items:center;gap:12px}
+
+/* Keep retry hidden even when theme button styles override display. */
+.nvs-forge-practice .nvs-forge-practice-question button.nvs-forge-practice-reset[hidden]{display:none!important}
+
+.nvs-forge-practice button:focus-visible,.nvs-forge-practice-feedback:focus-visible,.nvs-forge-practice legend:focus-visible{outline:2px solid currentColor;outline-offset:3px}

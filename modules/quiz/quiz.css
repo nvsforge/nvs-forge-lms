@@ -1,0 +1,5 @@
+.forge-quiz fieldset{border:1px solid currentColor;border-radius:8px;padding:1rem;margin:0 0 1.25rem;min-width:0}.forge-quiz legend{padding:0 .4rem;font-weight:600;max-width:100%}.forge-quiz label{display:flex;align-items:baseline;gap:.55rem;margin:.5rem 0;cursor:pointer}.forge-quiz input[type=radio]{accent-color:currentColor;flex:none}.forge-quiz button,.forge-quiz a.wp-element-button{cursor:pointer}
+
+.forge-quiz [hidden]{display:none!important}.forge-quiz-nav{margin:1rem 0}.forge-quiz-counter{margin:0 0 .75rem}
+
+.forge-quiz legend:focus-visible,.forge-quiz button:focus-visible,.forge-quiz a:focus-visible,.forge-quiz input:focus-visible,.forge-quiz-result:focus-visible{outline:2px solid currentColor;outline-offset:3px}

@@ -1,0 +1,84 @@
+/* Match the 850px course panel content width plus padding and border. */
+body.nvs-forge-admin #wpbody-content > .wrap { max-width: 888px; }
+body.nvs-forge-admin #wpbody-content > .wrap .nvsforgeca-course,
+body.nvs-forge-admin #wpbody-content > .wrap .nvsforgecp-admin-course,
+.forge-email-panel { box-sizing: border-box; width: 100%; max-width: 888px; }
+.forge-email-panel { background: #fff; border: 1px solid #ccd0d4; padding: 18px; margin: 14px 0; }
+.forge-email-panel > summary { cursor: pointer; font-weight: 600; font-size: 15px; padding: 8px 0; overflow-wrap: anywhere; }
+.forge-email-panel > summary:focus-visible { outline: 2px solid #2271b1; outline-offset: 3px; }
+.forge-email-body { padding-top: 8px; min-width: 0; }
+.forge-email-body .large-text { max-width: 100%; }
+body.nvs-forge-admin #wpbody-content > .wrap code { overflow-wrap: anywhere; }
+
+/* Student filters: consistent alignment, scoped to the student list. */
+.forge-student-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.forge-student-filters label { margin: 0; }
+.forge-student-filters input[type="search"],
+.forge-student-filters select,
+.forge-student-filters .button { box-sizing: border-box; height: 40px; min-height: 40px; margin: 0; max-width: 100%; }
+.forge-student-filters input[type="search"] { width: 185px; }
+.forge-student-filters select { max-width: min(240px, 100%); }
+.forge-student-filters .button { line-height: normal; }
+
+/* Shared admin spacing, scoped to plugin screens. Keep native WP list behavior. */
+body.nvs-forge-admin #wpbody-content > .wrap { --forge-admin-control: 40px; }
+body.nvs-forge-admin .wrap > h1 { margin-bottom: 12px; }
+body.nvs-forge-admin .wrap h2 { margin-top: 24px; }
+body.nvs-forge-admin .wrap .widefat { width: 100%; }
+body.nvs-forge-admin .wrap .form-table th { width: 200px; }
+body.nvs-forge-admin .wrap .form-table td { padding-top: 12px; padding-bottom: 12px; }
+body.nvs-forge-admin .wrap .form-table select,
+body.nvs-forge-admin .wrap .form-table input[type="text"],
+body.nvs-forge-admin .forge-email-body input[type="text"],
+body.nvs-forge-admin .forge-email-body input:not([type]) { min-height: var(--forge-admin-control); max-width: 100%; box-sizing: border-box; }
+body.nvs-forge-admin .forge-student-filters { margin: 12px 0 16px; }
+body.nvs-forge-admin.edit-php .wrap .search-box input[type="search"],
+body.nvs-forge-admin.edit-php .wrap .search-box .button,
+body.nvs-forge-admin.edit-php .wrap .tablenav select,
+body.nvs-forge-admin.edit-php .wrap .tablenav .actions .button { min-height: var(--forge-admin-control); box-sizing: border-box; margin-top: 0; margin-bottom: 0; }
+body.nvs-forge-admin.edit-php .wrap .tablenav { height: auto; min-height: 44px; margin: 12px 0 8px; }
+body.nvs-forge-admin.edit-php .wrap .tablenav .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+body.nvs-forge-admin.edit-php .wrap .tablenav .actions select { margin-right: 0; }
+body.nvs-forge-admin.edit-php .wp-list-table .column-date { width: 150px; }
+body.nvs-forge-admin .forge-option { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+body.nvs-forge-admin .forge-option-text { max-width: 100%; }
+@media (max-width: 782px) {
+ body.nvs-forge-admin .wrap .form-table th { width: auto; }
+ body.nvs-forge-admin.edit-php .wp-list-table .column-date { width: auto; }
+ body.nvs-forge-admin.edit-php .wrap .tablenav .actions { display: revert; }
+}
+body.nvs-forge-admin.post-type-forge_quiz:not(.edit-php) #wpbody-content > .wrap {max-width:1200px;}
+#forge-questions .forge-question-panel {border:1px solid #ccd0d4;border-radius:10px;padding:16px;margin:16px 0;min-width:0;}
+#forge-questions .forge-question-toggle {font-weight:600;color:inherit;text-decoration:none;}
+#forge-questions .forge-option {display:grid;grid-template-columns:24px minmax(0,1fr) 36px;gap:8px;align-items:center;margin:8px 0;}
+#forge-questions .forge-option > label:first-child {grid-column:2;grid-row:1;display:flex;align-items:center;gap:6px;}
+#forge-questions .forge-option-text {flex:1;min-width:0;width:100%;min-height:36px;}
+#forge-questions .forge-correct-label {grid-column:1;grid-row:1;}
+#forge-questions .forge-remove-option {grid-column:3;grid-row:1;padding:0;min-height:36px;}
+#forge-questions .forge-question-actions {display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:16px;}
+#forge-questions .forge-question-body[hidden] {display:none;}
+
+/* Optional engagement and connection screens. */
+.nvsfl-engagement, .nvsfl-connect-card { box-sizing:border-box; width:100%; max-width:888px; background:#fff; border:1px solid #dcdcde; border-radius:6px; margin:16px 0; padding:18px; overflow-wrap:anywhere; }
+.nvsfl-engagement { display:flex; align-items:center; gap:14px; flex-wrap:wrap; border-inline-start:4px solid #3858e9; }
+.nvsfl-engagement > .dashicons { color:#3858e9; background:#eef2ff; border-radius:6px; padding:9px; flex:none; }
+.nvsfl-engagement-copy { flex:1 1 260px; min-width:0; }
+body.nvs-forge-admin .wrap .nvsfl-engagement h2, body.nvs-forge-admin .wrap .nvsfl-survey-success h2 { margin:0 0 5px; font-size:15px; }
+.nvsfl-engagement-copy p { margin:0; color:#50575e; }
+.nvsfl-engagement-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-inline-start:auto; }
+.nvsfl-engagement-actions form { margin:0; }
+.nvsfl-connect-card > p:first-child { margin-top:0; }
+.nvsfl-connect-card pre { white-space:pre-wrap; overflow-wrap:anywhere; background:#f6f7f7; padding:12px; }
+.nvsfl-connect-card input, .nvsfl-connect-card select, .nvsfl-connect-card textarea { max-width:100%; }
+.nvsfl-survey-success { display:flex; align-items:flex-start; gap:12px; border-inline-start:4px solid #00a32a; padding:8px 14px; }
+.nvsfl-survey-success > .dashicons { color:#008a20; font-size:24px; width:24px; height:24px; flex:none; }
+.nvsfl-survey-success p { margin:0 0 12px; }
+.nvsfl-form-error { border-inline-start:4px solid #d63638; padding:10px; background:#fcf0f1; }
+@media (max-width:600px) { .nvsfl-engagement-actions { margin-inline-start:0; width:100%; } .nvsfl-engagement-copy { flex-basis:200px; } }
+
+.nvsfl-survey-newsletter { border-top:1px solid #dcdcde; margin:20px 0; padding-top:12px; }
+.nvsfl-survey-newsletter [hidden] { display:none; }
+.nvsfl-connect-card > h2:first-child { margin-top:0; }
+
+.nvsfl-reporting-panel > summary { cursor:pointer; font-size:15px; font-weight:600; }
+.nvsfl-reporting-panel .button { margin-bottom:6px; white-space:normal; }

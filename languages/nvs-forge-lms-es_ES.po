@@ -1,0 +1,873 @@
+# Spanish (Spain) translations for NVS Forge Learning.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the NVS Forge Learning
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: NVS Forge Learning 1.1.19\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-06 08:03+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: es_ES\n"
+"Language-Team: es_ES <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid " lessons completed"
+msgstr " lecciones completadas"
+
+msgid "%1$d / %2$d lessons completed"
+msgstr "%1$d / %2$d lecciones completadas"
+
+#, python-format
+msgid "%d quiz results deleted."
+msgstr "%d resultados de cuestionarios eliminados."
+
+#, python-format
+msgid "%s completed"
+msgstr "%s completado"
+
+msgid "+ Add course"
+msgstr "+ Añadir curso"
+
+msgid "Access denied."
+msgstr "Acceso denegado."
+
+msgid "Access restricted"
+msgstr "Acceso restringido"
+
+msgid "Access without purchase"
+msgstr "Acceso sin compra"
+
+msgid "Actions"
+msgstr "Acciones"
+
+msgid "Active"
+msgstr "Activo"
+
+msgid "Add answer"
+msgstr "Añadir respuesta"
+
+msgid "Add choice"
+msgstr "Añadir opción"
+
+msgid ""
+"Add learning activities using the NVS Forge Learning for WooCommerce "
+"blocks in the WordPress editor."
+msgstr ""
+"Añade actividades con los bloques de NVS Forge Learning for WooCommerce "
+"en el editor de WordPress."
+
+msgid "Add question"
+msgstr "Añadir pregunta"
+
+msgid "Add quiz"
+msgstr "Añadir cuestionario"
+
+msgid "Administrators"
+msgstr "Administradores"
+
+msgid "All courses"
+msgstr "Todos los cursos"
+
+msgid "All questions"
+msgstr "Todas las preguntas"
+
+msgid "Answer"
+msgstr "Respuesta"
+
+msgid "Assessment labels"
+msgstr "Etiquetas de evaluación"
+
+msgid "Audio reader"
+msgstr "Lector de audio"
+
+msgid "Audio title"
+msgstr "Título del audio"
+
+msgid "Available shortcodes"
+msgstr "Shortcodes disponibles"
+
+msgid "Average score"
+msgstr "Puntuación media"
+
+msgid "Back to students"
+msgstr "Volver a alumnos"
+
+msgid "Best score"
+msgstr "Mejor puntuación"
+
+msgid "Browser-based narration and dialogues with playback controls."
+msgstr "Narración y diálogos en el navegador con controles de reproducción."
+
+msgid "Choice "
+msgstr "Opción "
+
+msgid "Choose a quiz"
+msgstr "Elegir un cuestionario"
+
+msgid "Collapsed"
+msgstr "Contraída"
+
+msgid "Completed"
+msgstr "Completado"
+
+msgid ""
+"Configure each course. The parent title is used automatically, but no "
+"progress bar appears on the parent page."
+msgstr ""
+"Configura cada curso. El título superior se usa automáticamente, pero no "
+"aparece una barra de progreso en la página superior."
+
+#, python-brace-format
+msgid "Congratulations on completing {course_name}!"
+msgstr "¡Enhorabuena por completar {course_name}!"
+
+msgid "Connection error."
+msgstr "Error de conexión."
+
+msgid "Continue Learning"
+msgstr "Continuar aprendiendo"
+
+msgid "Correct"
+msgstr "Correcto"
+
+msgid "Correct answer"
+msgstr "Respuesta correcta"
+
+msgid "Course"
+msgstr "Curso"
+
+msgid "Course Access"
+msgstr "Acceso al curso"
+
+msgid "Course Progress"
+msgstr "Progreso del curso"
+
+msgid "Course access"
+msgstr "Acceso al curso"
+
+msgid "Course access revoked"
+msgstr "Acceso al curso revocado"
+
+msgid "Course access update"
+msgstr "Actualización del acceso al curso"
+
+msgid "Course completion"
+msgstr "Finalización del curso"
+
+msgid "Course enrollment"
+msgstr "Matriculación en el curso"
+
+msgid "Course navigation"
+msgstr "Navegación del curso"
+
+msgid "Course progress"
+msgstr "Progreso del curso"
+
+msgid ""
+"Course progress is configured in NVS Forge Learning for WooCommerce under"
+" Course Progress."
+msgstr ""
+"El progreso se configura en NVS Forge Learning for WooCommerce, en "
+"Progreso del curso."
+
+msgid "Course sidebar"
+msgstr "Barra lateral del curso"
+
+msgid "Courses"
+msgstr "Cursos"
+
+msgid "Create a parent page for each course and child pages for its lessons."
+msgstr ""
+"Crea una página superior para cada curso y páginas hijas para sus "
+"lecciones."
+
+msgid ""
+"Create courses using WordPress parent and child pages. Configure access "
+"and progress below."
+msgstr ""
+"Crea cursos con páginas superiores e hijas de WordPress. Configura acceso"
+" y progreso a continuación."
+
+msgid ""
+"Create quizzes in the Quizzes menu, then insert them into lessons for "
+"graded assessments."
+msgstr ""
+"Crea cuestionarios en el menú Cuestionarios e insértalos en las lecciones"
+" para evaluar."
+
+msgid "Customer without access"
+msgstr "Cliente sin acceso"
+
+msgid ""
+"Customize assessment labels in My Results. Leave blank to use the "
+"translated defaults."
+msgstr ""
+
+msgid "Dashboard:"
+msgstr "Panel:"
+
+msgid "Date"
+msgstr "Fecha"
+
+msgid "Default browser voice"
+msgstr "Voz predeterminada del navegador"
+
+msgid "Default playback speed"
+msgstr "Velocidad de reproducción predeterminada"
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Delete question"
+msgstr "Eliminar pregunta"
+
+msgid "Delete selected results"
+msgstr "Eliminar resultados seleccionados"
+
+msgid "Dialogue"
+msgstr "Diálogo"
+
+msgid "Disabled"
+msgstr "Desactivado"
+
+msgid "Display mode"
+msgstr "Modo de visualización"
+
+msgid "Edit Quiz"
+msgstr "Editar cuestionario"
+
+msgid "Eligible orders"
+msgstr "Pedidos válidos"
+
+msgid "Email"
+msgstr "Correo electrónico"
+
+msgid "Emails"
+msgstr "Correos electrónicos"
+
+msgid "Embed a quiz using its ID."
+msgstr "Inserta un cuestionario mediante su ID."
+
+msgid "Enable notification"
+msgstr "Activar notificación"
+
+msgid "Expanded"
+msgstr "Expandida"
+
+msgid "Explanation shown after correct answer"
+msgstr "Explicación tras la respuesta correcta"
+
+msgid "Fast"
+msgstr "Rápida"
+
+msgid "Filter"
+msgstr "Filtrar"
+
+msgid "First speaker voice"
+msgstr "Voz del primer hablante"
+
+msgid "Forge Audio"
+msgstr "Forge Audio"
+
+msgid "Forge Practice"
+msgstr "Forge Practice"
+
+msgid "Forge Quiz"
+msgstr "Forge Quiz"
+
+msgid "General"
+msgstr "General"
+
+msgid "Getting started"
+msgstr "Primeros pasos"
+
+msgid "Gutenberg blocks"
+msgstr "Bloques Gutenberg"
+
+msgid "Have you completed this lesson?"
+msgstr "¿Has completado esta lección?"
+
+msgid "Heading (optional)"
+msgstr "Encabezado (opcional)"
+
+#, python-brace-format
+msgid "Hi {student_first_name},"
+msgstr "Hola, {student_first_name}:"
+
+#, python-brace-format
+msgid "Hi {student_first_name}, congratulations on completing {course_name}!"
+msgstr "Hola, {student_first_name}: ¡enhorabuena por completar {course_name}!"
+
+#, python-brace-format
+msgid "Hi {student_first_name}, your access to {course_name} has been removed."
+msgstr "Hola, {student_first_name}: se ha retirado tu acceso a {course_name}."
+
+#, python-brace-format
+msgid "Hi {student_first_name}, your score for {quiz_name} is {quiz_score}."
+msgstr "Hola, {student_first_name}: tu puntuación en {quiz_name} es {quiz_score}."
+
+msgid "Hidden"
+msgstr "Oculta"
+
+msgid "Important:"
+msgstr "Importante:"
+
+msgid "In Course Access, configure protected pages and link WooCommerce products."
+msgstr ""
+"En Acceso a cursos, configure las páginas protegidas y vincule los "
+"productos de WooCommerce."
+
+msgid ""
+"In Course Progress, select the pages to track and arrange them in lesson "
+"order. Students mark lessons complete manually."
+msgstr ""
+"En Progreso del curso, selecciona las páginas y ordénalas por lección. "
+"Los alumnos marcan las lecciones como completadas manualmente."
+
+msgid "Include the parent page in overall course progress."
+msgstr "Incluir la página superior en el progreso total."
+
+msgid "Incorrect"
+msgstr "Incorrecto"
+
+msgid "Insert the Forge Quiz block or use this shortcode on a lesson page:"
+msgstr "Inserta el bloque Forge Quiz o usa este shortcode en una lección:"
+
+msgid "Invalid server response (HTTP "
+msgstr "Respuesta del servidor no válida (HTTP "
+
+msgid "Invalid status."
+msgstr "Estado no válido."
+
+msgid "Invalid student."
+msgstr "Estudiante no válido."
+
+msgid "Learning tools"
+msgstr "Herramientas de aprendizaje"
+
+msgid "Left"
+msgstr "Izquierda"
+
+msgid "Lesson"
+msgstr "Lección"
+
+msgid "Lesson "
+msgstr "Lección "
+
+msgid "Lesson navigation"
+msgstr "Navegación de lecciones"
+
+msgid "Lessons completed"
+msgstr "Lecciones completadas"
+
+msgid ""
+"Link a WooCommerce product to a course and select the pages to protect. "
+"The parent page remains public unless selected."
+msgstr ""
+"Vincula un producto WooCommerce a un curso y selecciona las páginas "
+"protegidas. La página superior es pública salvo que se seleccione."
+
+msgid "Listen to the dialogue"
+msgstr "Escucha el diálogo"
+
+msgid "Loading your progress..."
+msgstr "Cargando tu progreso..."
+
+msgid "Loading..."
+msgstr "Cargando..."
+
+msgid "Log in to access this lesson."
+msgstr "Inicia sesión para acceder a esta lección."
+
+msgid "Log in to save your progress."
+msgstr "Inicia sesión para guardar tu progreso."
+
+msgid "Log in to take this quiz."
+msgstr "Inicia sesión para realizar este cuestionario."
+
+msgid "Log in to view your courses."
+msgstr "Inicia sesión para ver tus cursos."
+
+msgid "Log in to view your results."
+msgstr "Inicia sesión para ver tus resultados."
+
+msgid "Logged-out visitor"
+msgstr "Visitante sin sesión"
+
+msgid "Mark incomplete"
+msgstr "Marcar como incompleta"
+
+msgid "Moderate"
+msgstr "Moderada"
+
+msgid "Move down"
+msgstr "Bajar"
+
+msgid "Move up"
+msgstr "Subir"
+
+msgid "My Account → My Courses."
+msgstr "Mi cuenta → Mis cursos."
+
+msgid "My Courses"
+msgstr "Mis cursos"
+
+msgid "My Results"
+msgstr "Mis resultados"
+
+msgid "NVS Forge Learning"
+msgstr ""
+
+msgid ""
+"NVS Forge Learning for WooCommerce requires WooCommerce to be installed "
+"and active."
+msgstr ""
+"NVS Forge Learning for WooCommerce requiere que WooCommerce esté "
+"instalado y activo."
+
+msgid ""
+"NVS Forge Learning for WooCommerce turns WordPress pages into online "
+"courses."
+msgstr ""
+"NVS Forge Learning for WooCommerce convierte páginas de WordPress en "
+"cursos en línea."
+
+msgid ""
+"NVS Forge Learning for WooCommerce: deactivate the original standalone "
+"learning plugins before using NVS Forge Learning for WooCommerce."
+msgstr ""
+
+msgid "Narration"
+msgstr "Narración"
+
+msgid "New Quiz"
+msgstr "Nuevo cuestionario"
+
+msgid "Next"
+msgstr "Siguiente"
+
+msgid "Next lesson"
+msgstr "Siguiente lección"
+
+#, python-format
+msgid "No attempts yet for %s."
+msgstr "Aún no hay intentos para %s."
+
+msgid "No child pages found."
+msgstr "No se encontraron páginas hijas."
+
+msgid "No matching enrollments."
+msgstr "No hay matrículas coincidentes."
+
+msgid "No matching students."
+msgstr "No hay alumnos coincidentes."
+
+msgid "No published quizzes found."
+msgstr "No se encontraron cuestionarios publicados."
+
+msgid "No quiz attempts yet."
+msgstr "Todavía no hay intentos."
+
+msgid "No quizzes found in Trash."
+msgstr "No hay cuestionarios en la papelera."
+
+msgid "No quizzes found."
+msgstr "No se encontraron cuestionarios."
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Not active — required for purchase-based access"
+msgstr "Inactivo — necesario para el acceso por compra"
+
+msgid "Not configured"
+msgstr "Sin configurar"
+
+msgid "Not quite. Try again!"
+msgstr "¡No del todo! Inténtalo de nuevo."
+
+msgid "Notifications are opt-in. Save templates before sending a test."
+msgstr ""
+"Las notificaciones son opcionales. Guarda las plantillas antes de enviar "
+"una prueba."
+
+msgid "One question at a time"
+msgstr "Una pregunta a la vez"
+
+#, python-format
+msgid "Other %s"
+msgstr "Otros %s"
+
+msgid "Other quizzes"
+msgstr "Otros cuestionarios"
+
+msgid "Pages to protect:"
+msgstr "Páginas que proteger:"
+
+msgid "Parent page:"
+msgstr "Página superior:"
+
+msgid "Permanently delete the selected quiz results?"
+msgstr "¿Eliminar permanentemente los resultados seleccionados?"
+
+msgid "Playback finished."
+msgstr "Reproducción finalizada."
+
+msgid "Playback interrupted: "
+msgstr "Reproducción interrumpida: "
+
+msgid "Playback language"
+msgstr "Idioma de reproducción"
+
+msgid "Playback mode"
+msgstr "Modo de reproducción"
+
+msgid "Playback paused."
+msgstr "Reproducción en pausa."
+
+msgid "Playback stopped."
+msgstr "Reproducción detenida."
+
+msgid "Playing: "
+msgstr "Reproduciendo: "
+
+msgid "Playing…"
+msgstr "Reproduciendo…"
+
+msgid "Please log in."
+msgstr "Inicia sesión."
+
+msgid "Plural label"
+msgstr "Etiqueta plural"
+
+msgid "Practice"
+msgstr "Práctica"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Previous lesson"
+msgstr "Lección anterior"
+
+msgid "Processing"
+msgstr "En proceso"
+
+msgid "Products granting access:"
+msgstr "Productos que conceden acceso:"
+
+msgid "Progress saved."
+msgstr "Progreso guardado."
+
+msgid "Protected courses"
+msgstr "Cursos protegidos"
+
+msgid "Purchase this course to access this lesson."
+msgstr "Compra este curso para acceder a esta lección."
+
+msgid "Question"
+msgstr "Pregunta"
+
+msgid "Question "
+msgstr "Pregunta "
+
+msgid "Question %1$s of %2$s"
+msgstr "Pregunta %1$s de %2$s"
+
+msgid "Questions"
+msgstr "Preguntas"
+
+msgid "Quiz"
+msgstr "Cuestionario"
+
+msgid "Quiz Results"
+msgstr "Resultados de cuestionarios"
+
+msgid "Quiz result"
+msgstr "Resultado del cuestionario"
+
+msgid "Quiz results"
+msgstr "Resultados de cuestionarios"
+
+msgid "Quizzes"
+msgstr "Cuestionarios"
+
+msgid "Quizzes completed"
+msgstr "Cuestionarios completados"
+
+msgid "Refunded or cancelled orders do not grant access."
+msgstr "Los pedidos reembolsados o cancelados no conceden acceso."
+
+msgid "Remove answer"
+msgstr "Eliminar respuesta"
+
+msgid "Remove choice"
+msgstr "Eliminar opción"
+
+msgid "Remove last choice"
+msgstr "Eliminar última opción"
+
+msgid "Remove question"
+msgstr "Eliminar pregunta"
+
+msgid "Remove this course"
+msgstr "Eliminar este curso"
+
+msgid "Require completion of the parent course page"
+msgstr "Requerir completar la página superior del curso"
+
+msgid "Restore default template"
+msgstr "Restaurar plantilla predeterminada"
+
+msgid "Retake Quiz"
+msgstr "Repetir cuestionario"
+
+msgid "Review Course"
+msgstr "Repasar curso"
+
+msgid "Right"
+msgstr "Derecha"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Save and send test to me"
+msgstr "Guardar y enviarme una prueba"
+
+msgid "Save courses"
+msgstr "Guardar cursos"
+
+msgid "Saving..."
+msgstr "Guardando..."
+
+msgid "Score"
+msgstr "Puntuación"
+
+msgid "Search Quizzes"
+msgstr "Buscar cuestionarios"
+
+msgid "Second speaker voice"
+msgstr "Voz del segundo hablante"
+
+msgid "Select"
+msgstr "Seleccionar"
+
+msgid "Select My Account for the login redirect."
+msgstr "Selecciona Mi cuenta para redirigir al inicio de sesión."
+
+msgid "Select a page"
+msgstr "Selecciona una página"
+
+msgid "Select a parent page with child pages."
+msgstr "Selecciona una página superior con páginas hijas."
+
+msgid "Select a parent page."
+msgstr "Selecciona una página superior."
+
+msgid "Select a sidebar position for configured lesson pages."
+msgstr ""
+"Selecciona la posición de la barra lateral para las lecciones "
+"configuradas."
+
+msgid "Select all results"
+msgstr "Seleccionar todos los resultados"
+
+msgid "Select at least one result."
+msgstr "Seleccione al menos un resultado."
+
+msgid "Select quiz"
+msgstr "Seleccionar cuestionario"
+
+msgid "Select result"
+msgstr "Seleccionar resultado"
+
+msgid "Select the access denied page."
+msgstr "Selecciona la página de acceso denegado."
+
+msgid "Select the pages to track and use the arrows to reorder them:"
+msgstr "Selecciona las páginas y ordénalas con las flechas:"
+
+msgid "Sender email"
+msgstr "Correo del remitente"
+
+msgid "Sender name"
+msgstr "Nombre del remitente"
+
+msgid "Session expired. Reload the page."
+msgstr "Sesión caducada. Recarga la página."
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Settings saved."
+msgstr "Ajustes guardados."
+
+msgid "Show transcript"
+msgstr "Mostrar transcripción"
+
+msgid "Singular label"
+msgstr "Etiqueta singular"
+
+msgid "Slow"
+msgstr "Lenta"
+
+msgid "Speech playback is unavailable in this browser."
+msgstr "La reproducción de voz no está disponible en este navegador."
+
+msgid "Speed"
+msgstr "Velocidad"
+
+msgid "Start your course"
+msgstr "Comienza tu curso"
+
+msgid "Student"
+msgstr "Alumno"
+
+msgid "Student name or email"
+msgstr "Nombre o correo del alumno"
+
+msgid "Students"
+msgstr "Alumnos"
+
+msgid "Students receive immediate feedback. No grades or results are stored."
+msgstr ""
+"Los alumnos reciben respuesta inmediata. No se guardan notas ni "
+"resultados."
+
+msgid "Subject"
+msgstr "Asunto"
+
+msgid "Submit Quiz"
+msgstr "Enviar cuestionario"
+
+msgid "Test accepted by the mail system."
+msgstr "Prueba aceptada por el sistema de correo."
+
+msgid "Test email failed."
+msgstr "Error al enviar el correo de prueba."
+
+msgid "Text or dialogue"
+msgstr "Texto o diálogo"
+
+msgid "This page is not part of a configured course."
+msgstr "Esta página no pertenece a un curso configurado."
+
+msgid "Transcript"
+msgstr "Transcripción"
+
+msgid "Try again"
+msgstr "Inténtalo de nuevo"
+
+msgid "Unable to save progress."
+msgstr "No se pudo guardar el progreso."
+
+msgid "Unavailable quiz"
+msgstr "Cuestionario no disponible"
+
+msgid "Ungraded exercises with immediate feedback."
+msgstr "Ejercicios sin nota con respuesta inmediata."
+
+msgid "Ungraded multiple-choice exercises with instant feedback."
+msgstr "Ejercicios de opción múltiple sin nota con respuesta inmediata."
+
+msgid "Use Settings to configure the optional course navigation sidebar."
+msgstr "Usa Ajustes para configurar la barra lateral opcional del curso."
+
+msgid "Use Speaker: text on separate lines for up to two voices."
+msgstr "Usa Hablante: texto en líneas separadas para hasta dos voces."
+
+msgid ""
+"Use Students for progress and assessment history, and Course Progress for"
+" tracking configuration."
+msgstr ""
+"Use Estudiantes para consultar el progreso y las evaluaciones, y Progreso"
+" del curso para configurar el seguimiento."
+
+msgid ""
+"Use the arrows to reorder courses and pages. Save to apply the order to "
+"the dashboard."
+msgstr ""
+"Usa las flechas para ordenar cursos y páginas. Guarda para aplicar el "
+"orden al panel."
+
+msgid "View Course"
+msgstr "Ver curso"
+
+msgid "View Results"
+msgstr "Ver resultados"
+
+msgid "View student course progress and quiz results."
+msgstr "Consulta el progreso y los resultados de los alumnos."
+
+msgid "Voice 1"
+msgstr "Voz 1"
+
+msgid "Voice 2"
+msgstr "Voz 2"
+
+msgid "Voice selection"
+msgstr "Selección de voz"
+
+msgid "Welcome to NVS Forge Learning for WooCommerce"
+msgstr "Bienvenido a NVS Forge Learning for WooCommerce"
+
+#, python-brace-format
+msgid "Welcome to {course_name}!"
+msgstr "¡Bienvenido a {course_name}!"
+
+msgid ""
+"WooCommerce is required. Students enroll through qualifying WooCommerce "
+"orders and access My Courses and My Results through My Account."
+msgstr ""
+"WooCommerce es obligatorio. Los estudiantes se inscriben mediante pedidos"
+" válidos de WooCommerce y acceden a Mis cursos y Mis resultados desde Mi "
+"cuenta."
+
+msgid "You are not allowed to do this."
+msgstr "No tiene permiso para hacer esto."
+
+#, python-brace-format
+msgid "You are now enrolled in {course_name}."
+msgstr "Ya estás matriculado en {course_name}."
+
+msgid "You do not have access to any online courses yet."
+msgstr "Todavía no tienes acceso a ningún curso en línea."
+
+#, python-brace-format
+msgid "Your results for {quiz_name}"
+msgstr "Tus resultados de {quiz_name}"
+
+msgid "⏸ Pause"
+msgstr "⏸ Pausar"
+
+msgid "■ Stop"
+msgstr "■ Detener"
+
+msgid "▶ Play"
+msgstr "▶ Reproducir"
+
+msgid "▶ Resume"
+msgstr "▶ Reanudar"
+
+msgid "✓ Correct! "
+msgstr "✓ ¡Correcto! "
+
+msgid "✓ Course completed"
+msgstr "✓ Curso completado"
+
+msgid "✓ Lesson completed"
+msgstr "✓ Lección completada"
+
+msgid "✓ Mark complete"
+msgstr "✓ Marcar como completada"
+
+msgid "Overview"
+msgstr "Vista general"
